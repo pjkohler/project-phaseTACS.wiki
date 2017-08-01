@@ -15,7 +15,10 @@
    width="500"
    height="630"
    viewBox="0 0 500 630"
-   sodipodi:docname="montage_20170517_skeri0004.svg">
+   sodipodi:docname="montage_20170517_skeri0004.svg"
+   inkscape:export-filename="/Users/kohler/code/git/project-phaseTACS.wiki/images/montage_20170517_skeri0004.png"
+   inkscape:export-xdpi="100"
+   inkscape:export-ydpi="100">
   <metadata
      id="metadata8">
     <rdf:RDF>
@@ -24,7 +27,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -45,10 +48,10 @@
      showgrid="false"
      showguides="false"
      inkscape:zoom="1.24"
-     inkscape:cx="290.39401"
-     inkscape:cy="278.31478"
-     inkscape:window-x="198"
-     inkscape:window-y="43"
+     inkscape:cx="182.32949"
+     inkscape:cy="342.83091"
+     inkscape:window-x="235"
+     inkscape:window-y="56"
      inkscape:window-maximized="0"
      inkscape:current-layer="layer4" />
   <g
