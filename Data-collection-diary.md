@@ -13,6 +13,9 @@ Montage (note: marker only session):
 
 <img src="images/montage_20170719_skeri0004.png" width="350">
 
+<a href="images/montage_20170719_skeri0004_notes.png">Handwritten notes on marker placement</a>
+
+
 Scans:
 
 ## 20170720_nl-0037
