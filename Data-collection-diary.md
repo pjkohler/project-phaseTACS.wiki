@@ -47,15 +47,14 @@ Montage:
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-run01_unwarp_15619_4_1
-run02_phaseTACS_15619_5_1
-run03_unwarp_15619_11_1
-(note: subject was taken out of scanner and re-positioned here)
-run04_phaseTACS_15619_12_1 (note: possible brief stimulus drop-off)
-run05_phaseTACS_15619_13_1
-run06_phaseTACS_15619_14_1
-run07_inplane_15619_15_1
-run08_MarkerT1_15619_16_1
+*run01_unwarp_15619_4_1
+*run02_phaseTACS_15619_5_1
+*run03_unwarp_15619_11_1 (note: subject was taken out of scanner and re-positioned after this scan)
+*run04_phaseTACS_15619_12_1 (note: possible brief stimulus drop-off)
+*run05_phaseTACS_15619_13_1
+*run06_phaseTACS_15619_14_1
+*run07_inplane_15619_15_1
+*run08_MarkerT1_15619_16_1
 
 ## 20170801_skeri0004
 
@@ -66,13 +65,13 @@ Montage:
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-run01_unwarp_15622_4_1
-run02_phaseTACS_15622_5_1
-run03_phaseTACS_15622_6_1
-run04_phaseTACS_15622_7_1
-run05_phaseTACS_15622_8_1
-run06_inplane_15622_9_1
-run07_MarkerT1_15622_10_1
+*run01_unwarp_15622_4_1
+*run02_phaseTACS_15622_5_1
+*run03_phaseTACS_15622_6_1
+*run04_phaseTACS_15622_7_1
+*run05_phaseTACS_15622_8_1
+*run06_inplane_15622_9_1
+*run07_MarkerT1_15622_10_1
 
 ## 20170803_skeri0004.png
 
@@ -83,12 +82,11 @@ Montage:
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-
-run01_unwarp_15639_4_1
-run02_phaseTACS_15639_5_1
-run03_phaseTACS_15639_6_1
-run04_phaseTACS_15639_7_1
-run05_phaseTACS_15639_8_1
-run06_inplane_15639_9_1
-run07_MarkerT1_15639_10_1
+*run01_unwarp_15639_4_1
+*run02_phaseTACS_15639_5_1
+*run03_phaseTACS_15639_6_1
+*run04_phaseTACS_15639_7_1
+*run05_phaseTACS_15639_8_1
+*run06_inplane_15639_9_1
+*run07_MarkerT1_15639_10_1
 
