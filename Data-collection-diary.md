@@ -49,7 +49,7 @@ Ring markers were used throughout the session, so only a single T1 needed to be 
 Scans:
 * run01_unwarp_15619_4_1
 * run02_phaseTACS_15619_5_1
-* run03_unwarp_15619_11_1 (note: subject was taken out of scanner and re-positioned after this scan)
+* run03_unwarp_15619_11_1  (note: subject was taken out of scanner and re-positioned after this scan)
 * run04_phaseTACS_15619_12_1 (note: possible brief stimulus drop-off)
 * run05_phaseTACS_15619_13_1
 * run06_phaseTACS_15619_14_1
