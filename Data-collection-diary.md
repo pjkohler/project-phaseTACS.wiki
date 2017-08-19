@@ -90,3 +90,37 @@ Scans:
 * run06_inplane_15639_9_1
 * run07_MarkerT1_15639_10_1
 
+## 20170817_nl-0037.png
+
+Montage:
+
+<img src="images/montage_20170817_nl-0037.png" width="350">
+
+Ring markers were used throughout the session, so only a single T1 needed to be collected.  
+
+Scans:
+* run01_unwarp_15792_4_1
+* run02_phaseTACS_15792_5_1 (180 TRs)
+* run03_phaseTACS_15792_6_1 (180 TRs)
+* run04_phaseTACS_15792_7_1 (180 TRs)
+* run05_phaseTACS_15792_8_1 (180 TRs)
+* run06_inplane_15792_9_1
+* run07_MarkerT1_15792_10_1
+
+## 20170818_nl-0011.png
+
+Montage:
+
+<img src="images/montage_20170818_nl-0011.png" width="350">
+
+Ring markers were used throughout the session, so only a single T1 needed to be collected.  
+
+Scans:
+* run01_unwarp_15807_4_1
+* run02_phaseTACS_15807_5_1 (180 TRs)
+* run03_phaseTACS_15807_6_1 (180 TRs)
+* run04_phaseTACS_15807_7_1 (180 TRs)
+* run05_phaseTACS_15807_8_1 (180 TRs)
+* run06_inplane_15807_9_1
+* run07_MarkerT1_15807_10_1
+
