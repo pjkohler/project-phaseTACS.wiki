@@ -1,6 +1,6 @@
 ## 20170517_skeri0004
 
-Montage (note: no markers used in this session):
+Montage (note: no markers used in this session): P07-OZ-P08
 
 <img src="images/montage_20170517_skeri0004.png" width="350">
 
@@ -20,7 +20,7 @@ Scans:
 
 ## 20170720_nl-0037
 
-Montage:
+Montage: P07-OZ-P08
 
 <img src="images/montage_20170720_nl-0037.png" width="350">
 
@@ -30,86 +30,103 @@ Scans:
 
 ## 20170731_nl-0032
 
-Montage:
+Montage: CZ-OZ
 
 <img src="images/montage_20170731_nl-0032.png" width="350">
 
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
+* 15612_3_1 (task_phtacs_run_1_sbref)
+* 15612_4_1 (task_phtacs_run_1_pe1_ssg)
+* 15612_5_1 (task_phtacs_run_1_ssg, 190 TRs)
+* 15612_6_1 (task_phtacs_run_2_ssg, 190 TRs)
+* 15612_7_1 (task_phtacs_run_3_ssg, 190 TRs)
+* 15612_8_2 (task_phtacs_run_4_ssg, 190 TRs) 
+* 15612_9_1 (anat_T1w_inplane)
+* 15612_10_1 (anat_T1w, marker T1)
 
 ## 20170801_nl-0037
 
-Montage:
+Montage: CZ-OZ
 
 <img src="images/montage_20170801_nl-0037.png" width="350">
 
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-* run01_unwarp_15619_4_1
-* run02_phaseTACS_15619_5_1 <br />(note: subject was taken out of scanner and re-positioned after this scan)
-* run03_unwarp_15619_11_1
-* run04_phaseTACS_15619_12_1 (note: possible brief stimulus drop-off)
-* run05_phaseTACS_15619_13_1
-* run06_phaseTACS_15619_14_1
-* run07_inplane_15619_15_1
-* run08_MarkerT1_15619_16_1
+* 15619_3_1 (task_phtacs_run_1_sbref)
+* 15619_4_1 (task_phtacs_run_1_pe1_ssg)
+* 15622_5_1 (task_phtacs_run_1_ssg, 190 TRs) 
+* 15622_6_1 (problems w/ stimulation)
+* 15622_7_1 (problems w/ stimulation)
+<br />(note: subject was taken out of scanner and re-positioned after this scan)
+* 15619_10_1 (task_phtacs_run_2_sbref)
+* 15619_11_1 (task_phtacs_run_2_pe1_ssg)
+* 15622_12_1 (task_phtacs_run_2_ssg, 180 TRs)
+* 15622_13_1 (task_phtacs_run_3_ssg, 180 TRs)
+* 15622_14_1 (task_phtacs_run_4_ssg, 180 TRs)
+* 15622_15_1 (anat_T1w_inplane)
+* 15622_16_1 (anat_T1w, marker T1)
+
 
 ## 20170801_skeri0004
 
-Montage:
+Montage: CZ-OZ
 
 <img src="images/montage_20170801_skeri0004.png" width="350">
 
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-* run01_unwarp_15622_4_1
-* run02_phaseTACS_15622_5_1
-* run03_phaseTACS_15622_6_1
-* run04_phaseTACS_15622_7_1
-* run05_phaseTACS_15622_8_1
-* run06_inplane_15622_9_1
-* run07_MarkerT1_15622_10_1
+* 15622_3_1 (task_phtacs_run_1_sbref)
+* 15622_4_1 (task_phtacs_run_1_pe1_ssg)
+* 15622_5_1 (task_phtacs_run_1_ssg, 180 TRs)
+* 15622_6_1 (task_phtacs_run_2_ssg, 180 TRs)
+* 15622_7_1 (task_phtacs_run_3_ssg, 180 TRs)
+* 15622_8_1 (task_phtacs_run_4_ssg, 180 TRs) 
+* 15622_9_1 (anat_T1w_inplane)
+* 15622_10_1 (anat_T1w, marker T1)
 
 ## 20170803_skeri0004
 
-Montage:
+Montage: T7-OZ-T8
 
 <img src="images/montage_20170803_skeri0004.png" width="350">
 
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-* run01_unwarp_15639_4_1
-* run02_phaseTACS_15639_5_1
-* run03_phaseTACS_15639_6_1
-* run04_phaseTACS_15639_7_1
-* run05_phaseTACS_15639_8_1
-* run06_inplane_15639_9_1
-* run07_MarkerT1_15639_10_1
+* 15639_3_1 (task_phtacs_run_1_sbref)
+* 15639_4_1 (task_phtacs_run_1_pe1_ssg)
+* 15639_5_1 (task_phtacs_run_1_ssg, 180 TRs)
+* 15639_6_1 (task_phtacs_run_2_ssg, 180 TRs)
+* 15639_7_1 (task_phtacs_run_3_ssg, 180 TRs)
+* 15639_8_1 (task_phtacs_run_4_ssg, 180 TRs) 
+* 15639_9_1 (anat_T1w_inplane)
+* 15639_10_1 (anat_T1w, marker T1)
 
 ## 20170817_nl-0037
 
-Montage:
+Montage: T7-OZ-T8
 
 <img src="images/montage_20170817_nl-0037.png" width="350">
 
 Ring markers were used throughout the session, so only a single T1 needed to be collected.  
 
 Scans:
-* run01_unwarp_15792_4_1
-* run02_phaseTACS_15792_5_1 (180 TRs)
-* run03_phaseTACS_15792_6_1 (180 TRs)
-* run04_phaseTACS_15792_7_1 (180 TRs)
-* run05_phaseTACS_15792_8_1 (180 TRs)
-* run06_inplane_15792_9_1
-* run07_MarkerT1_15792_10_1
+* 15792_3_1 (task_phtacs_run_1_sbref)
+* 15792_4_1 (task_phtacs_run_1_pe1_ssg)
+* 15792_5_1 (task_phtacs_run_1_ssg, 180 TRs)
+* 15792_6_1 (task_phtacs_run_2_ssg, 180 TRs)
+* 15792_7_1 (task_phtacs_run_3_ssg, 180 TRs)
+* 15792_8_1 (task_phtacs_run_4_ssg, 180 TRs) 
+* 15792_9_1 (anat_T1w_inplane)
+* 15792_10_1 (anat_T1w, marker T1)
 
 ## 20170818_nl-0011
 
-Montage:
+Montage: CZ-OZ
 
 <img src="images/montage_20170818_nl-0011.png" width="350">
 
@@ -127,7 +144,7 @@ Scans:
 
 ## 20170822_nl-0032
 
-Montage:
+Montage: T7-OZ-T8
 
 <img src="images/montage_20170822_nl-0032.png" width="350">
 
@@ -145,7 +162,7 @@ Scans:
 
 ## 20170829_nl-0032
 
-Montage:
+Montage: P07-OZ-P08
 
 <img src="images/montage_20170829_nl-0032.png" width="350">
 
